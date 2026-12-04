@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f1e9">
+<meta name="description" content="Cabina fotográfica ficticia de Jongno Fire Station, Naryu Project RPG. Crea tu postal personalizada.">
+<title>Jongno, cerca de ti | Cabina fotográfica</title>
+<style>
+:root{--ivory:#f6f1e9;--ivory-light:#fcf9f3;--navy:#152944;--navy-deep:#112338;--red:#8f1f28;--red-dark:#75151d;--line:#d8d1c7;--muted:#5b5d60;--ink:#22252b;--shadow:0 18px 40px rgba(24,26,31,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eae6e0;color:var(--ink);font-family:Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #dba74f;outline-offset:3px}svg{display:block}.icon{height:21px;width:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.page-shell{max-width:1680px;min-height:100vh;margin:auto;background:var(--ivory);box-shadow:0 0 55px rgba(0,0,0,.13)}
+.site-header{height:100px;padding:0 clamp(20px,4.7vw,75px);display:flex;align-items:center;justify-content:space-between;gap:30px;background:var(--ivory-light);position:relative;z-index:10;border-bottom:1px solid rgba(40,40,40,.06);overflow:hidden}
+.site-header:after{content:"";position:absolute;right:25px;top:-38px;width:64px;height:180px;transform:skew(-23deg);background:linear-gradient(90deg,var(--red) 0 19px,transparent 19px 25px,var(--red) 25px 33px,transparent 33px 40px,var(--red) 40px 47px,transparent 47px);pointer-events:none}
+.header-identity{display:flex;align-items:center;gap:21px;min-width:0}.badge-crop{height:76px;width:83px;flex:0 0 83px;overflow:hidden;position:relative}.badge-crop img{width:116px;height:auto;max-width:none;position:absolute;top:-1px;left:-19px;clip-path:inset(0 0 24% 0)}.identity-wording{min-width:0}.identity-wording strong{font-size:clamp(16px,1.85vw,26px);font-weight:800;letter-spacing:-.04em;color:var(--navy);line-height:1.15;display:block;white-space:nowrap}.identity-wording span{font-size:clamp(8px,.88vw,12px);color:var(--navy);font-weight:600;letter-spacing:.035em;display:block;margin-top:2px;white-space:nowrap}.identity-wording small{font-size:clamp(8px,.8vw,11px);color:#77716e;letter-spacing:.035em;display:block;margin-top:4px;white-space:nowrap}.identity-divider{height:52px;width:1px;background:#68615b;margin:0 6px;flex:none}.identity-district strong{font-size:clamp(16px,1.85vw,26px)}
+.top-nav{display:flex;align-items:center;gap:35px;margin-right:50px;align-self:stretch}.nav-btn{display:flex;position:relative;align-items:center;gap:8px;padding:0 3px;border:0;background:transparent;color:#303338;font-size:15px;white-space:nowrap}.nav-btn.active:after{content:"";height:3px;background:var(--red);position:absolute;left:0;right:0;bottom:-20px;border-radius:9px}.nav-btn:hover{color:var(--red)}
+.section[hidden]{display:none!important}
+/* landing image: separate photographic compositions for wide and narrow devices */
+.hero{position:relative;min-height:clamp(625px,68vh,790px);background:#25333e;overflow:hidden;isolation:isolate}.hero-media,.hero-photo{position:absolute;inset:0;width:100%;height:100%}.hero-photo{object-fit:cover;object-position:center 49%}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,15,21,.90) 0%,rgba(11,17,22,.77) 28%,rgba(9,17,22,.40) 51%,rgba(0,0,0,.02) 78%),linear-gradient(0deg,rgba(5,8,12,.25),transparent 55%);z-index:1}.hero-copy{z-index:2;position:relative;color:white;max-width:750px;padding:clamp(80px,10vh,135px) 0 70px clamp(30px,7vw,116px)}.eyebrow{font-size:clamp(12px,1.25vw,17px);text-transform:uppercase;letter-spacing:.37em;line-height:1.7;color:#f8f2ee;white-space:nowrap}.brand-title{margin:24px 0 0;position:relative;max-width:700px}.camera-mark{display:flex;justify-content:center;width:min(100%,630px);margin:0 0 8px}.camera-mark .icon{width:48px;height:48px;stroke-width:1.3}.brand-title h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.043em;font-size:clamp(48px,5vw,82px);line-height:.95;margin:0;text-shadow:0 1px 4px rgba(0,0,0,.1);white-space:nowrap}.brand-title .lower{font-style:italic;font-size:.75em;display:block;margin-left:5px;margin-top:6px;letter-spacing:-.045em}.frame-corners{position:absolute;inset:7px -16px 2px -24px;pointer-events:none;border:0}.frame-corners::before,.frame-corners::after{content:"";position:absolute;width:30px;height:30px;border-color:rgba(255,255,255,.88);border-style:solid}.frame-corners::before{left:0;top:0;border-width:2px 0 0 2px;border-top-left-radius:7px}.frame-corners::after{right:0;bottom:0;border-width:0 2px 2px 0;border-bottom-right-radius:7px}.ribbon{display:inline-flex;align-items:center;margin-top:22px;background:#8f1d26;min-height:39px;padding:8px 35px;text-transform:uppercase;letter-spacing:.19em;font-size:13px;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}.hero-description{font-size:clamp(16px,1.45vw,21px);line-height:1.5;margin:30px 0 12px;max-width:520px;font-weight:400}.red-rule{height:4px;width:72px;background:#a72a32;margin:26px 0 28px}.primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(#a52b33,#8c1b24);border:1px solid #bf474b;color:white;font-size:14px;font-weight:700;letter-spacing:.012em;padding:17px 25px;min-height:55px;border-radius:10px;box-shadow:0 6px 19px rgba(40,8,14,.17);transition:transform .15s,filter .15s}.primary-btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.primary-btn .icon{height:23px;width:23px}
+/* steps ribbon */
+.steps-band{background:#f7f2e9;padding:29px clamp(22px,5vw,88px) 25px;border-bottom:1px solid var(--line)}.steps-inner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1470px;margin:auto}.step{display:flex;gap:17px;align-items:flex-start;padding:4px 22px;border-right:1px solid #bdb4aa}.step:first-child{padding-left:0}.step:last-child{border:0;padding-right:0}.step .icon{color:#811923;width:31px;height:31px;stroke-width:1.5;flex:none}.step b{font-size:13px;font-weight:700;display:block;margin-bottom:5px}.step p{font-size:12px;line-height:1.5;margin:0;color:#37343a}.step.community{align-items:center}
+/* cabina */
+.studio-section{background:#f8f4ee;padding:49px clamp(22px,4vw,72px) 75px}.studio-head{text-align:center;max-width:710px;margin:5px auto 33px}.kicker{letter-spacing:.23em;color:var(--red);font-size:11px;font-weight:700}.studio-head h2{font-family:Georgia,serif;font-size:clamp(38px,4.2vw,62px);font-weight:500;line-height:1.12;color:var(--navy);margin:12px 0}.studio-head p{margin:0;color:#6b665f;line-height:1.65;font-size:15px}.studio-intro{max-width:1230px;margin:auto auto 36px;padding:16px 23px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center;font-size:13px;color:#5d5b58}.studio-intro .icon{color:var(--red)}.studio-grid{max-width:1230px;margin:auto;display:grid;grid-template-columns:minmax(310px,.95fr) minmax(330px,1fr);align-items:start;gap:clamp(28px,5vw,77px)}.postcard-wrap{padding:13px;background:white;border:1px solid #e3dcd2;box-shadow:var(--shadow);border-radius:5px;max-width:520px;margin:auto;width:100%}.preview-canvas{display:block;width:100%;height:auto;background:#fbf6f1;touch-action:none;cursor:grab;user-select:none}.preview-canvas:active{cursor:grabbing}.preview-caption{text-align:center;margin:17px 0 4px;font-size:12px;letter-spacing:.04em;color:#807a73}.controls{background:#fffdfa;border:1px solid #e7ded4;border-radius:7px;padding:clamp(23px,2.9vw,38px);box-shadow:0 18px 35px rgba(31,26,21,.05)}.controls h3{font-family:Georgia,serif;font-size:29px;font-weight:500;color:var(--navy);margin:0 0 7px}.controls .muted{font-size:14px;line-height:1.65;color:#6b655f;margin:0 0 26px}.upload-button{display:flex;justify-content:center;align-items:center;gap:12px;padding:17px;border-radius:7px;background:var(--red);color:white;font-weight:700;cursor:pointer;min-height:54px}.upload-button:hover{background:var(--red-dark)}.upload-button .icon{height:23px;width:23px}.upload-button input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.upload-button:focus-within{outline:3px solid #dba74f;outline-offset:3px}.control-divider{height:1px;background:#e7dfd5;margin:29px 0}.control-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:5px 0 14px}.control-line label{font-size:14px;font-weight:700;color:#26374b}.control-line small{font-size:12px;color:#6d6863}input[type=range]{width:100%;accent-color:var(--red);cursor:pointer;height:22px}.move-hint{color:#75716c;font-size:12px;line-height:1.55;margin:12px 0 18px}.reset-btn{border:1px solid #d0c7be;color:#354253;padding:9px 16px;background:white;border-radius:6px;font-size:13px}.reset-btn:hover{background:#f5eee7}.download-head{font-size:13px;color:#384554;font-weight:700;margin:0 0 13px}.download-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.download-btn{border:0;border-radius:7px;background:var(--navy);color:#fff;font-size:14px;padding:15px 10px;display:flex;justify-content:center;align-items:center;gap:7px;font-weight:700}.download-btn:hover{background:#203d60}.download-btn:disabled{background:#9ca8b1;cursor:not-allowed}.download-btn .icon{width:18px;height:18px}.status{font-size:13px;color:#305b40;min-height:22px;margin-top:14px;line-height:1.4}.privacy-note{font-size:12px;color:#6f6962;line-height:1.6;margin:22px 0 0}.privacy-note .icon{display:inline-block;width:14px;height:14px;vertical-align:-2px}
+/* Footer and small safety notice */
+.site-footer{position:relative;background:#f5f0e8;overflow:hidden;padding:31px clamp(22px,5vw,70px) 0;border-top:1px solid #dbd4ca}.footer-text{max-width:1050px;margin:0 auto;position:relative;z-index:1}.fiction-notice{display:flex;align-items:flex-start;gap:16px;max-width:950px;margin:0 auto 18px;color:#51524f}.fiction-notice .icon{width:23px;height:23px;stroke:var(--red);margin-top:1px}.fiction-notice strong{display:block;font-size:12px;letter-spacing:.065em;color:#384357;margin-bottom:8px}.fiction-notice p{font-size:12px;line-height:1.7;margin:0 0 7px}.credits{font-size:12px;color:#59616a;text-align:center;border-top:1px solid #d7d0c6;padding:17px 0 0;max-width:950px;margin:0 auto}.skyline{display:block;height:clamp(75px,9vw,120px);width:100%;margin-top:6px;opacity:.5}
+@media(min-width:1300px){.hero{min-height:760px}.hero-copy{padding-top:140px}.brand-title h1{font-size:76px}}
+@media(max-width:1080px){.site-header{padding:0 24px;gap:14px}.top-nav{gap:18px;margin-right:38px}.header-identity{gap:11px}.identity-divider{margin:0 1px}.hero-copy{max-width:640px}.steps-inner{gap:0}.step{padding:0 12px;gap:11px}}
+@media(max-width:760px){.site-header{height:88px;padding:0 17px;gap:8px}.site-header:after{right:-8px;width:24px;top:0;height:100px;background:linear-gradient(90deg,var(--red) 0 8px,transparent 8px 12px,var(--red) 12px 18px,transparent 18px)}.header-identity{gap:7px}.badge-crop{height:59px;width:58px;flex-basis:58px}.badge-crop img{width:87px;left:-15px;top:0}.identity-wording strong{font-size:15px}.identity-wording span{font-size:7.2px}.identity-wording small{font-size:7.2px;white-space:normal;line-height:1.15;margin-top:2px}.identity-divider{height:37px;margin:0 3px}.identity-district strong{font-size:14px}.top-nav{margin-right:4px;gap:11px}.nav-btn{font-size:12px;gap:3px}.nav-btn .icon{height:16px;width:16px}.nav-btn.active:after{bottom:-17px;height:2px}.hero{min-height:min(820px,calc(100svh - 88px));height:720px}.hero-photo{object-position:center center}.hero:before{background:linear-gradient(0deg,rgba(7,14,22,.95) 1%,rgba(9,17,25,.83) 31%,rgba(7,14,22,.31) 61%,rgba(7,14,22,.05) 84%)}.hero-copy{height:100%;display:flex;flex-direction:column;justify-content:flex-end;max-width:none;padding:42px 26px 49px}.eyebrow{font-size:11px;letter-spacing:.27em}.brand-title{margin-top:13px;max-width:530px}.brand-title h1{font-size:clamp(42px,9vw,70px)}.brand-title .lower{margin-top:3px}.camera-mark{justify-content:flex-start;margin-bottom:12px}.camera-mark .icon{width:36px;height:36px}.frame-corners{inset:1px -10px 2px -8px}.ribbon{font-size:11px;margin-top:16px}.hero-description{font-size:16px;margin:20px 0 0;max-width:420px}.red-rule{margin:16px 0 19px}.steps-band{padding:26px 20px}.steps-inner{grid-template-columns:1fr 1fr;gap:20px 5px}.step{border:none;padding:0 10px 0 0}.step:nth-child(odd){border-right:1px solid #c7c0b6}.step .icon{width:25px;height:25px}.step b{font-size:12px}.step p{font-size:11px}.studio-section{padding:38px 20px 65px}.studio-grid{grid-template-columns:1fr}.postcard-wrap{max-width:470px}.controls{max-width:620px;margin:auto;width:100%}.site-footer{padding-left:20px;padding-right:20px}}
+@media(max-width:500px){.site-header{height:75px;padding:0 10px 0 6px;gap:4px}.badge-crop{height:49px;width:46px;flex-basis:46px}.badge-crop img{width:71px;left:-13px;top:0}.identity-wording strong{font-size:12px}.identity-wording span{font-size:6px}.identity-wording small{font-size:6px}.identity-divider{height:30px;width:1px;margin:0 1px}.identity-district strong{font-size:12px}.top-nav{gap:5px;margin-right:10px}.nav-btn{font-size:11px;gap:2px}.nav-btn .icon{height:14px;width:14px}.nav-btn.active:after{bottom:-15px}.hero{height:calc(100svh - 75px);min-height:635px;max-height:810px}.hero-copy{padding:27px 23px 50px}.brand-title h1{font-size:clamp(38px,10.5vw,56px)}.frame-corners{right:2px}.hero-description{font-size:15px;line-height:1.5}.primary-btn{font-size:12px;padding:14px 19px}.steps-inner{gap:21px 8px}.step{gap:7px;padding:0 8px 0 0}.step .icon{width:20px;height:20px}.step p{font-size:10px}.step b{font-size:11px}.studio-head h2{font-size:39px}.download-row{gap:7px}.download-btn{font-size:12px}.fiction-notice p{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></symbol>
+ <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+ <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/></symbol>
+ <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="8" cy="18" r="2" fill="currentColor"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M17 4a4 4 0 0 1 0 8m1 4a5 5 0 0 1 4 5"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+</svg>
+<div class="page-shell">
+<header class="site-header">
+ <div class="header-identity" aria-label="Estación de Bomberos de Jongno, Distrito de Jongno">
+  <div class="badge-crop" aria-hidden="true"><img src="assets/logo-jongno.png" alt=""></div>
+  <div class="identity-wording"><strong lang="ko">종로소방서</strong><span>JONGNO FIRE STATION</span><small>Government of Naryu</small></div>
+  <div class="identity-divider" aria-hidden="true"></div>
+  <div class="identity-wording identity-district"><strong lang="ko">종로구</strong><span>JONGNO DISTRICT</span></div>
+ </div>
+ <nav class="top-nav" aria-label="Navegación principal">
+  <button type="button" data-view="inicio" class="nav-btn active" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Inicio</button>
+  <button type="button" data-view="cabina" class="nav-btn"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Cabina</button>
+ </nav>
+</header>
+<main>
+ <section class="section" id="inicio" aria-labelledby="inicio-titulo">
+  <div class="hero">
+   <picture class="hero-media"><source media="(max-width:760px)" srcset="assets/hero-mobile.png"><img class="hero-photo" src="assets/hero-desktop.png" alt="Fachada de la estación ficticia de bomberos de Jongno, con vehículos de emergencias."></picture>
+   <div class="hero-copy">
+    <div class="eyebrow">Cabina fotográfica</div>
+    <div class="brand-title"><div class="camera-mark"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></div><span class="frame-corners" aria-hidden="true"></span><h1 id="inicio-titulo">JONGNO,<span class="lower">cerca de ti</span></h1></div>
+    <div><span class="ribbon">Jongno Fire Station</span></div>
+    <p class="hero-description">Llévate un recuerdo de la jornada de acercamiento ciudadano del Cuerpo de Bomberos de Naryu, Distrito de Jongno.</p>
+    <div class="red-rule"></div>
+    <button type="button" class="primary-btn" data-view="cabina"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>ENTRAR A LA CABINA <svg class="icon" aria-hidden="true" style="width:16px"><use href="#i-arrow"/></svg></button>
+   </div>
+  </div>
+  <div class="steps-band" aria-label="Cómo funciona la cabina">
+   <div class="steps-inner">
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><div><b>Sube tu fotografía</b><p>Selecciona una imagen desde tu dispositivo.</p></div></div>
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg><div><b>Ajusta el encuadre</b><p>Mueve la fotografía y ajusta su posición.</p></div></div>
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><div><b>Descarga tu postal</b><p>Guarda la imagen y llévate el recuerdo.</p></div></div>
+    <div class="step community"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><div><b>Acercamiento ciudadano</b><p>Una actividad recreativa de la estación de Jongno.</p></div></div>
+   </div>
+  </div>
+ </section>
+ <section class="section" id="cabina" hidden aria-labelledby="cabina-titulo">
+  <div class="steps-band" aria-label="Instrucciones para crear tu postal">
+   <div class="steps-inner">
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><div><b>01. Sube tu fotografía</b><p>Selecciona una imagen de tu personaje.</p></div></div>
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg><div><b>02. Ajusta el encuadre</b><p>Mueve la imagen y cambia su tamaño.</p></div></div>
+    <div class="step"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><div><b>03. Descarga la postal</b><p>Guárdala en PNG o JPG.</p></div></div>
+    <div class="step community"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><div><b>Jongno, cerca de ti</b><p>Jornada de acercamiento ciudadano · RPG.</p></div></div>
+   </div>
+  </div>
+  <div class="studio-section">
+   <div class="studio-head"><div class="kicker">JONGNO FIRE STATION · CABINA FOTOGRÁFICA</div><h2 id="cabina-titulo">Tu postal de Jongno</h2><p>Elige una fotografía, acomódala en la postal y guarda tu recuerdo.</p></div>
+   <div class="studio-intro"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Las imágenes se procesan en tu navegador. No necesitas registrarte ni utilizar la cámara.</span></div>
+   <div class="studio-grid">
+    <div><div class="postcard-wrap"><canvas id="postcardCanvas" class="preview-canvas" width="1122" height="1567" tabindex="0" role="img" aria-label="Vista previa editable de la postal de Jongno. Arrastra la fotografía dentro del recuadro para acomodarla.">Tu navegador no es compatible con Canvas.</canvas></div><p class="preview-caption">POSTAL DE JONGNO · EDICIÓN DIGITAL</p></div>
+    <div class="controls"><h3>Personaliza tu recuerdo</h3><p class="muted">Añade una fotografía de tu personaje. Después podrás desplazarla y acercarla hasta que encaje en la composición.</p>
+     <label class="upload-button" for="photoInput"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>Subir fotografía <input id="photoInput" type="file" accept="image/png,image/jpeg,image/webp,image/avif" aria-label="Seleccionar fotografía desde tu dispositivo"></label>
+     <div class="control-divider"></div>
+     <div class="control-line"><label for="zoomControl">Ajustar fotografía</label><small id="zoomValue">100 %</small></div>
+     <input type="range" id="zoomControl" min="1" max="3" step="0.01" value="1" disabled aria-label="Acercar o alejar fotografía"><p class="move-hint">Arrastra la imagen dentro de la postal para moverla. Utiliza el control para acercarla o alejarla.</p>
+     <button type="button" class="reset-btn" id="resetButton" disabled>Restablecer encuadre</button>
+     <div class="control-divider"></div>
+     <p class="download-head">Descargar postal</p>
+     <div class="download-row"><button class="download-btn" id="pngButton" disabled><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Descargar PNG</button><button class="download-btn" id="jpgButton" disabled><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Descargar JPG</button></div>
+     <div class="status" id="photoStatus" role="status" aria-live="polite">Sube una fotografía para comenzar.</div>
+     <p class="privacy-note"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Tu fotografía no se envía a ningún servidor de esta página. La descarga se genera directamente en tu dispositivo.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer class="site-footer">
+ <div class="footer-text"><div class="fiction-notice"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>AVISO IMPORTANTE · PROYECTO FICTICIO</strong><p>La Estación de Bomberos de Jongno representada en este sitio es una institución ficticia perteneciente al universo de roleplay <b>Naryu Project</b>. Esta página tiene fines exclusivamente recreativos y narrativos. No representa a ninguna entidad gubernamental ni cuerpo de emergencias real, ni proporciona asistencia o atención de emergencias.</p><p>Ante una emergencia real, comunícate con los servicios de emergencia de tu localidad.</p></div></div><div class="credits">Arte, recursos visuales, diseño y programación: <b>@artev.ren</b> &nbsp;·&nbsp; Naryu Project RPG</div></div>
+ <svg class="skyline" viewBox="0 0 1450 135" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Siluetas decorativas de montañas, arquitectura tradicional coreana y torre sobre la ciudad">
+  <g fill="none" stroke="#a19c95" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M0 117 Q115 93 211 110 Q307 72 395 109 Q503 84 569 111 Q636 62 724 111 Q817 69 919 112 Q991 94 1035 112 Q1109 76 1194 111 Q1280 82 1450 112"/>
+   <path d="M0 124 Q78 114 115 119 Q172 96 228 117 Q300 88 350 119 Q434 102 502 119 Q570 81 641 123 Q735 103 796 121 Q894 93 978 120 Q1046 88 1112 122 Q1210 104 1450 122"/>
+   <path d="M15 119V78h175v41 M30 79 101 38 178 79 M19 75l79-32 87 32M54 65h105M36 94h134M47 118V92h20v26m19 0V92h20v26m18 0V92h19v26"/>
+   <path d="M3 87h198M78 40v-9h46v9M90 30v-5h22v5"/>
+   <path d="M1257 120V58h9v62m-18-63h27m-30-7h33l-6-12h-22zM1261 37V24m-13 38h26M1259 22v-8m-16 108h37"/>
+   <path d="M1308 121v-27h30v27m-29-19h29m-22-22h17v14M1370 121v-38h34v38m-40-39h44l-20-14z"/>
+   <path d="M220 120v-17h22v17m14 0V90h32v30m15 0v-23h17v23M1054 120V92h31v28m11 0v-20h17v20"/>
+   <path d="M0 128h1450"/>
+  </g>
+ </svg>
+</footer>
+</div>
+<script>
+(()=>{'use strict';
+ const navButtons=[...document.querySelectorAll('[data-view]')];
+ const views={inicio:document.getElementById('inicio'),cabina:document.getElementById('cabina')};
+ function changeView(name,{scroll=true}={}){if(!views[name])name='inicio';for(const [key,section] of Object.entries(views))section.hidden=key!==name;document.querySelectorAll('.nav-btn').forEach(btn=>{const active=btn.dataset.view===name;btn.classList.toggle('active',active);if(active)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');});if(scroll)window.scrollTo({top:0,behavior:'instant'});}
+ for(const btn of navButtons)btn.addEventListener('click',()=>{const name=btn.dataset.view;if(location.hash!=='#'+name){location.hash=name;}else changeView(name);});
+ window.addEventListener('hashchange',()=>changeView(location.hash.slice(1)));
+ changeView(location.hash.slice(1),{scroll:false});
+ const canvas=document.getElementById('postcardCanvas');const ctx=canvas.getContext('2d',{alpha:false});const template=new Image();template.src='assets/polaroid-decorativa.png';
+ const photoInput=document.getElementById('photoInput'),zoom=document.getElementById('zoomControl'),zoomValue=document.getElementById('zoomValue'),reset=document.getElementById('resetButton'),png=document.getElementById('pngButton'),jpg=document.getElementById('jpgButton'),status=document.getElementById('photoStatus');
+ const slot={x:294,y:67,w:744,h:1091};let photo=null;let zoomFactor=1;let offsetX=0;let offsetY=0;let objectUrl=null;let dragging=false;let previous=null;
+ function drawPlaceholder(){ctx.save();ctx.beginPath();ctx.rect(slot.x,slot.y,slot.w,slot.h);ctx.clip();let grad=ctx.createLinearGradient(slot.x,slot.y,slot.x+slot.w,slot.y+slot.h);grad.addColorStop(0,'#ddd8d0');grad.addColorStop(.53,'#c5ced4');grad.addColorStop(1,'#e2d9ca');ctx.fillStyle=grad;ctx.fillRect(slot.x,slot.y,slot.w,slot.h);ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=1;for(let i=-slot.h;i<slot.w+slot.h;i+=120){ctx.beginPath();ctx.moveTo(slot.x+i,slot.y);ctx.lineTo(slot.x+i+slot.h,slot.y+slot.h);ctx.stroke()}ctx.font='24px Arial,sans-serif';ctx.textAlign='center';ctx.fillStyle='#5f6b73';ctx.fillText('TU FOTOGRAFÍA AQUÍ',slot.x+slot.w/2,slot.y+slot.h/2);ctx.restore();}
+ function photoDimensions(){if(!photo)return null;const scale=Math.max(slot.w/photo.naturalWidth,slot.h/photo.naturalHeight)*zoomFactor;return {w:photo.naturalWidth*scale,h:photo.naturalHeight*scale};}
+ function clamp(){if(!photo)return;const {w,h}=photoDimensions();const maxX=Math.max(0,(w-slot.w)/2);const maxY=Math.max(0,(h-slot.h)/2);offsetX=Math.min(maxX,Math.max(-maxX,offsetX));offsetY=Math.min(maxY,Math.max(-maxY,offsetY));}
+ function render(){if(!ctx)return;ctx.fillStyle='#fcf7f1';ctx.fillRect(0,0,canvas.width,canvas.height);if(photo){clamp();const {w,h}=photoDimensions();ctx.save();ctx.beginPath();ctx.rect(slot.x,slot.y,slot.w,slot.h);ctx.clip();ctx.drawImage(photo,slot.x+(slot.w-w)/2+offsetX,slot.y+(slot.h-h)/2+offsetY,w,h);ctx.restore();}else drawPlaceholder();if(template.complete&&template.naturalWidth)ctx.drawImage(template,0,0,canvas.width,canvas.height);}
+ template.onload=render;template.onerror=()=>{status.textContent='No se pudo cargar la plantilla. Revisa que exista assets/polaroid-decorativa.png.';};render();
+ photoInput.addEventListener('change',()=>{const file=photoInput.files&&photoInput.files[0];if(!file)return;if(!file.type.startsWith('image/')){status.textContent='Selecciona una imagen válida (PNG, JPG, WEBP o AVIF).';return;}const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>{if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=url;photo=img;zoomFactor=1;offsetX=0;offsetY=0;zoom.value='1';zoomValue.textContent='100 %';[zoom,reset,png,jpg].forEach(el=>el.disabled=false);status.textContent='Fotografía cargada. Ya puedes ajustarla y descargarla.';render();};img.onerror=()=>{URL.revokeObjectURL(url);status.textContent='No se pudo abrir esa imagen. Prueba con un archivo JPG o PNG.';};img.src=url;});
+ zoom.addEventListener('input',()=>{zoomFactor=Number(zoom.value);zoomValue.textContent=Math.round(zoomFactor*100)+' %';render();});reset.addEventListener('click',()=>{offsetX=0;offsetY=0;zoomFactor=1;zoom.value='1';zoomValue.textContent='100 %';render();});
+ function relativePosition(ev){const rect=canvas.getBoundingClientRect();return{x:(ev.clientX-rect.left)*canvas.width/rect.width,y:(ev.clientY-rect.top)*canvas.height/rect.height};}
+ canvas.addEventListener('pointerdown',e=>{if(!photo)return;const p=relativePosition(e);if(p.x<slot.x||p.x>slot.x+slot.w||p.y<slot.y||p.y>slot.y+slot.h)return;dragging=true;previous=p;canvas.setPointerCapture(e.pointerId);});
+ canvas.addEventListener('pointermove',e=>{if(!dragging||!photo)return;const p=relativePosition(e);offsetX+=p.x-previous.x;offsetY+=p.y-previous.y;previous=p;render();});
+ ['pointerup','pointercancel','lostpointercapture'].forEach(t=>canvas.addEventListener(t,()=>{dragging=false;previous=null;}));
+ canvas.addEventListener('keydown',e=>{if(!photo)return;const d=14;let used=true;if(e.key==='ArrowLeft')offsetX-=d;else if(e.key==='ArrowRight')offsetX+=d;else if(e.key==='ArrowUp')offsetY-=d;else if(e.key==='ArrowDown')offsetY+=d;else used=false;if(used){e.preventDefault();render();}});
+ async function download(type){if(!photo)return;if(!template.complete||!template.naturalWidth){status.textContent='La plantilla todavía no está lista.';return;}render();const mime=type==='jpg'?'image/jpeg':'image/png';const ext=type==='jpg'?'jpg':'png';const blob=await new Promise(resolve=>canvas.toBlob(resolve,mime,.95));if(!blob){status.textContent='No se pudo generar el archivo. Intenta de nuevo.';return;}const href=URL.createObjectURL(blob);const link=document.createElement('a');link.href=href;link.download=`postal-jongno-naryu.${ext}`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(href),1200);status.textContent='Postal preparada para descargar en '+ext.toUpperCase()+'.';}
+ png.addEventListener('click',()=>download('png'));jpg.addEventListener('click',()=>download('jpg'));
+})();
+</script>
+</body>
+</html>
